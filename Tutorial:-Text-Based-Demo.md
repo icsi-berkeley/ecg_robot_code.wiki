@@ -3,6 +3,8 @@ This demo allows a user to issue natural language commands via a command line in
 `>> Robot1, move to the big red box!`  
 `FED1_ProblemSolver: robot1_instance is moving to (6.0, 6.0, 0.0)`
 
+The same Robot Problem Solver that's used in the text demo can be used for the Morse/ROS demos -- just with different API calls. 
+
 # System Requirements
 
 This demo has the same requirements as the [ecg-framework-code](https://github.com/icsi-berkeley/ecg_framework_code/wiki/Scripts#system-requirements). Follow the guidelines there (including downloading the other ECG repositories, such as ecg_grammars), and once you've installed the dependencies, you can proceed.
@@ -39,3 +41,7 @@ Once the Analyzer is running, you can start the text-based system by running:
 
 `./setup.sh`
 
+This initializes the following Agents:  
+1. Robot Problem Solver: receives n-tuple, solves problem  
+2. UI-Agent: receives text, produces n-tuple with help from Analyzer and Specializer (also sets up a proxy connection to the localhost on which the Analyzer runs)  
+3. Text-Agent: prompts user for input, sends text to UI-Agent  
