@@ -12,3 +12,5 @@ This demo has the same requirements as the [ecg-framework-code](https://github.c
 To download the ecg_robot_code repository, clone it in the same directory as ecg_framework_code and ecg_grammars:
 
 `git clone https://github.com/icsi-berkeley/ecg_robot_code`
+
+This repository contains **app** versions of the various **core** components in the framework (details on the "core" code can be found [here](https://github.com/icsi-berkeley/ecg_framework_code/wiki)). 
