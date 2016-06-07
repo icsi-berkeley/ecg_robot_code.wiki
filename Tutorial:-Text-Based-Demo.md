@@ -50,3 +50,7 @@ If all goes well, you should be prompted with the following screen:
 
 `./setup.sh`  
 `>`
+
+# Using the System
+
+Without a visualization of the simulated world, the demo is not as rich as the 
