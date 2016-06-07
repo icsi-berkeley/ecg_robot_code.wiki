@@ -53,4 +53,18 @@ If all goes well, you should be prompted with the following screen:
 
 # Using the System
 
-Without a visualization of the simulated world, the demo is not as rich as the 
+Without a visualization of the simulated world, the demo is not as rich as the [Morse demo](https://github.com/icsi-berkeley/ecg_robot_code/wiki/Tutorial:-Morse-Demo). However, the user can still issue commands, assert information, and also query information about the six boxes (box1-box6) that exist in the world. World information is contained in a hard-coded [JSON world model](https://github.com/icsi-berkeley/ecg_robot_code/blob/master/src/main/robots/mock/world.json), which is used to produce the Problem Solver's context model. 
+
+## Queries
+
+An interesting first query can be asking about the locations of various objects. Objects can be referenced either by their proper name, such as...
+
+`where is box1?`  
+`FED1_ProblemSolver: the position of the Box1 is (6.0, 6.0, 0.0).`
+
+...Or by a description, such as:
+
+`where is the big red box?`  
+`FED1_ProblemSolver: the position of the red box is (6.0, 6.0, 0.0).`
+
+Both questions are actually about the same object, but the reply is tailored to the input language.
