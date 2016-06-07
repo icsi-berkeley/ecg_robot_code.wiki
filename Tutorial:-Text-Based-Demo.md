@@ -14,3 +14,28 @@ To download the ecg_robot_code repository, clone it in the same directory as ecg
 `git clone https://github.com/icsi-berkeley/ecg_robot_code`
 
 This repository contains **app** versions of the various **core** components in the framework (details on the "core" code can be found [here](https://github.com/icsi-berkeley/ecg_framework_code/wiki)). 
+
+# Initializing the Analyzer
+
+Like ecg_framework_code, there is a bash script called `analyzer.sh`. Also like ecg_framework_code, it assumes the ecg_grammars repository is installed in the same directory, adjacent to ecg_robot_code. Unlike the framework version, however, this initializes the ECG Analyzer with the `compRobots` grammar. The `compRobots` grammar is distinct from the `research` grammar because it: 1) contains vocabulary specific to the robot application, and 2) imports more of the inactive packages defined in "core".
+
+Run the Analyzer with the following command:
+
+`./analyzer.sh`
+
+Note that by default, the Jython command to run the Analyzer looks like this:
+
+`jython -m analyzer ../ecg_grammars/compRobots.prefs`
+
+Depending on your computer's processing power, you might need to run a variant of the command (also found in `analyzer.sh`), which allocates virtual memory to the Jython process:
+
+`jython -J-Xmx4g -m analyzer ../ecg_grammars/compRobots.prefs`
+
+You can change the number in the command to change how much memory you allocate, but beware that allocating too much of your machine's memory resources could affect the behavior of other applications.
+
+# Initializing the Text-Based System
+
+Once the Analyzer is running, you can start the text-based system by running:
+
+`./setup.sh`
+
