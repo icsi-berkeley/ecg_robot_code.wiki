@@ -45,3 +45,8 @@ This initializes the following Agents:
 1. Robot Problem Solver: receives n-tuple, solves problem  
 2. UI-Agent: receives text, produces n-tuple with help from Analyzer and Specializer (also sets up a proxy connection to the localhost on which the Analyzer runs)  
 3. Text-Agent: prompts user for input, sends text to UI-Agent  
+
+If all goes well, you should be prompted with the following screen:
+
+`./setup.sh`  
+`>`
