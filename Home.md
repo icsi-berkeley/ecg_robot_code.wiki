@@ -4,6 +4,8 @@ To learn more about the system in general, check out the [ECG homepage](https://
 
 To get started with our robot application, we recommend you begin with the [text-based demo](https://github.com/icsi-berkeley/ecg_robot_code/wiki/Tutorial:-Text-Based-Demo). 
 
+Once you familiarize yourself with the text-based version, you can try the [MORSE version](https://github.com/icsi-berkeley/ecg_robot_code/wiki/Tutorial:-Morse-Demo).
+
 
 
 
