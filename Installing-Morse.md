@@ -9,13 +9,12 @@ The Morse website includes [instructions](https://www.openrobots.org/morse/doc/s
 
 From the [Morse website](https://www.openrobots.org/morse/doc/stable/user/installation.html):
 
-```
-Only Linux (x86, x86_64) is currently officially supported. MORSE is mainly developed on Fedora and Ubuntu, but we don’t expect problems on other distributions.
+_Only Linux (x86, x86_64) is currently officially supported. MORSE is mainly developed on Fedora and Ubuntu, but we don’t expect problems on other distributions._
 
-Other UNIXes systems probably work as well, like FreeBSD or Apple MacOSX. Limited testing has been performed on OSX 10.8 with success (see below for the Homebrew recipe).
+_Other UNIXes systems probably work as well, like FreeBSD or Apple MacOSX. Limited testing has been performed on OSX 10.8 with success (see below for the Homebrew recipe)._
 
-MORSE does not currently officially support Microsoft Windows, although some users reported success. Testers/maintainers for Windows are welcome!
-```
+_MORSE does not currently officially support Microsoft Windows, although some users reported success. Testers/maintainers for Windows are welcome!_
+
 
 
 ## Mac Installation:
