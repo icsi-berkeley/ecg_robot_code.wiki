@@ -103,3 +103,56 @@ Finally, a user can ask to identify objects by their properties, such as:
 `FED1_ProblemSolver: box6, box2, box5`  
 `> which boxes are red?`  
 `FED1_ProblemSolver: box1, box4`
+
+## Assertions
+
+The user can also make assertions about the state of the world, such as object properties. These are somewhat under-developed in the Problem Solver -- e.g., many more assertions can be converted into n-tuples than can be "solved" by the Problem Solver. Below are some examples of the types of assertions that can be made:
+
+`> the blue box weighs 5 pounds`  
+`> Robot1 has 10 gallons of fuel`
+
+## Commands
+
+Commands are probably the most interesting aspect of the system, since it involves actually carrying out an action. With the text-based demo, this action simply takes the form of changing the world model, and then reporting back the results of the action through a printed statement. 
+
+_Moving_ is the main action that the robot is capable of. Note that in general, a **Motion** event has several important parameters that can be specified by language: _heading/direction_, _speed_, _distance_, and a _source-path-goal_ (e.g. instructing the robot to move TO an object). These parameters all have defaults, so they don't have to be specified by language.  
+
+`> Robot1, move north!`  
+`FED1_ProblemSolver: robot1_instance is moving to (0.0, 4.0, 0.0)`  
+`> Robot1, move 5 inches north!`  
+`FED1_ProblemSolver: robot1_instance is moving to (0.0, 9.0, 0.0)`  
+`> Robot1, move to the big red box!`  
+`FED1_ProblemSolver: robot1_instance is moving to (6.0, 6.0, 0.0)`  
+
+The _speed_ parameter will not affect the printed out statements, but it will appear in the n-tuple. _Speed_ can be modulated with manner verbs like "dash" or "amble", or with adverbs like "quickly" or "slowly".
+
+_Pushing_ is another significant action. This involves more problem solving, since the robot has to get in a position to push the box, and then actually carry out the action. 
+
+`> Robot1, push the big red box 4 inches north!`   
+`FED1_ProblemSolver: robot1_instance is moving to (6.0, 2.0, 0.0)`  
+`FED1_ProblemSolver: robot1_instance is moving to (6.0, 10.0, 0.0)`   
+
+Note that if the robot is unable to carry out the action, the Problem Solver will notify the user:
+
+`> Robot1, push the blue box north!`    
+`FED1_ProblemSolver: box6 is in the way`  
+`> Robot1, push the big red box 1000 inches north!`  
+`FED1_ProblemSolver: not enough fuel`  
+
+### Conditional Commands
+
+Another interesting aspect of the system is that it can process conditional statements, including conditional imperatives. In terms of the n-tuple, a conditional imperative can be composed with a Yes/No query (condition) and a command (imperative).
+
+`> Robot1, if the box near the green box is red, push it south!`
+
+Try out various yes/no questions as the conditions. Here, you can also ask questions about modality:
+
+`> Robot1, if you can move to the big red box, push it north!`
+
+You can also use _while_ instead of _if_, which stipulates that the robot carry out the action as long as the condition is satisfied:
+
+`> Robot1, while you are not near box1, move 1 inch north!`
+
+
+
+
