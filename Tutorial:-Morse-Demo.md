@@ -1,4 +1,16 @@
-TBD
+Sean Trott
+contact: <seantrott@icsi.berkeley.edu>
+
+***
+
+We integrated our [NLU system](https://github.com/icsi-berkeley/ecg_homepage/wiki) with the [Morse Robotics Simulator](https://www.openrobots.org/morse/doc/stable/morse.html) to create a simulated robot that can be controlled with input language. See this [video link](https://www.youtube.com/watch?v=mffl4-FqZaU) for a compilation.
+
+If you haven't already, read the tutorial on the [text-based demo](https://github.com/icsi-berkeley/ecg_robot_code/wiki/Tutorial:-Text-Based-Demo) to familiarize yourself with the system. Once you've done that, you can move onto the instructions below.
+
+
+# Install MORSE
+
+Step one is installing Morse. Check out the [instructions here](https://github.com/icsi-berkeley/ecg_robot_code/wiki/Installing-Morse). 
 
 
 # Initializing Morse/Blender
