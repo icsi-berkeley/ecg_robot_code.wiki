@@ -153,6 +153,11 @@ You can also use _while_ instead of _if_, which stipulates that the robot carry 
 
 `> Robot1, while you are not near box1, move 1 inch north!`
 
+# Adding New Actions
+
+If you'd like to add new behavior to the robot, you'll need to add new vocabulary. If you want to add an entirely new procedure or behavior (e.g. "swimming"), you'd need to add code to the Problem Solver (check out [this documentation](https://github.com/icsi-berkeley/ecg_framework_code/wiki/Core-Action-Modules#problem-solver) on how the solver is written for guidelines). However, if you just want to modulate existing behavior with new actions, such as change the speed at which the robot moves, it's as easy as adding a token to the grammar.
+
+Tokens can be added using Token Tool. To add a simple token like "dash", see [here](https://github.com/icsi-berkeley/ecg_workbench_release/wiki/Token-Tool) for a brief tutorial. You'll need the [ECG Workbench](https://github.com/icsi-berkeley/ecg_workbench_release) and accompanying tutorial. 
 
 
 
