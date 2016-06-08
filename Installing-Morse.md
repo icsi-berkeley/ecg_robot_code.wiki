@@ -3,14 +3,24 @@ Email: <seantrott@icsi.berkeley.edu>
 
 ***
 
-Morse is a simulator that uses the Blender graphics engine; it’s been formally tested in Linux, but we run it successfully on Macs - as far as I know, it hasn’t been tested on Windows.
+The Morse website includes [instructions](https://www.openrobots.org/morse/doc/stable/user/installation.html) for installation. Feel free to use one of these options; the instructions below describe the exact procedure we used for installation, and also details some bugs (and fixes) a couple users ran into.
+
+# System Requirements
+
+From the [Morse website](https://www.openrobots.org/morse/doc/stable/user/installation.html):
+
+```
+Only Linux (x86, x86_64) is currently officially supported. MORSE is mainly developed on Fedora and Ubuntu, but we don’t expect problems on other distributions.
+
+Other UNIXes systems probably work as well, like FreeBSD or Apple MacOSX. Limited testing has been performed on OSX 10.8 with success (see below for the Homebrew recipe).
+
+MORSE does not currently officially support Microsoft Windows, although some users reported success. Testers/maintainers for Windows are welcome!
+```
 
 
 ## Mac Installation:
 
-
-
-The Morse website conveniently includes instructions (http://www.openrobots.org/morse/doc/1.2/user/installation.html) for installation. The specific process we followed will be explained below, but feel free to use one of the options on the site (we used Homebrew for installation, but there are also manual install options). Additionally, there are certain compatibilities that arose on the Yosemite update. If you don’t have Yosemite, don’t bother reading that section (just read the “installation procedure section”), but if you do, you’ll need to make additional changes.
+The specific process we followed will be explained below, but feel free to use one of the options on the site (we used Homebrew for installation, but there are also manual install options). Additionally, there are certain compatibilities that arose on the Yosemite update. If you don’t have Yosemite, don’t bother reading that section (just read the “installation procedure section”), but if you do, you’ll need to make additional changes.
 
 ### Installation procedure:
 1) Install Homebrew (requires Xcode and command line tools): 
