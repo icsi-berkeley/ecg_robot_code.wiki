@@ -3,12 +3,12 @@ Email: <seantrott@icsi.berkeley.edu>
 
 ***
 
-# Installing Morse
+Morse is a simulator that uses the Blender graphics engine; it’s been formally tested in Linux, but we run it successfully on Macs - as far as I know, it hasn’t been tested on Windows.
 
 
 ## Mac Installation:
 
-Morse is a simulator that uses the Blender graphics engine; it’s been formally tested in Linux, but we run it successfully on Macs - as far as I know, it hasn’t been tested on Windows.
+
 
 The Morse website conveniently includes instructions (http://www.openrobots.org/morse/doc/1.2/user/installation.html) for installation. The specific process we followed will be explained below, but feel free to use one of the options on the site (we used Homebrew for installation, but there are also manual install options). Additionally, there are certain compatibilities that arose on the Yosemite update. If you don’t have Yosemite, don’t bother reading that section (just read the “installation procedure section”), but if you do, you’ll need to make additional changes.
 
