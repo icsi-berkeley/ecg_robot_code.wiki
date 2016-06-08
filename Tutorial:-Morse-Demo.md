@@ -7,6 +7,8 @@ We integrated our [NLU system](https://github.com/icsi-berkeley/ecg_homepage/wik
 
 If you haven't already, read the tutorial on the [text-based demo](https://github.com/icsi-berkeley/ecg_robot_code/wiki/Tutorial:-Text-Based-Demo) to familiarize yourself with the system. Once you've done that, you can move onto the instructions below.
 
+***
+
 
 # Install MORSE
 
