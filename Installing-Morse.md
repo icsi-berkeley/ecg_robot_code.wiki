@@ -7,19 +7,13 @@ The Morse website includes [instructions](https://www.openrobots.org/morse/doc/s
 
 # System Requirements
 
-From the [Morse website](https://www.openrobots.org/morse/doc/stable/user/installation.html):
-
-_Only Linux (x86, x86_64) is currently officially supported. MORSE is mainly developed on Fedora and Ubuntu, but we don’t expect problems on other distributions._
-
-_Other UNIXes systems probably work as well, like FreeBSD or Apple MacOSX. Limited testing has been performed on OSX 10.8 with success (see below for the Homebrew recipe)._
-
-_MORSE does not currently officially support Microsoft Windows, although some users reported success. Testers/maintainers for Windows are welcome!_
-
-
+See the [Morse website](https://www.openrobots.org/morse/doc/stable/user/installation.html#system-requirements) for the precise system requirements. We have installed and run Morse on both Linux and Mac, but not on Windows. 
 
 ## Mac Installation:
 
-The specific process we followed will be explained below, but feel free to use one of the options on the site (we used Homebrew for installation, but there are also manual install options). Additionally, there are certain compatibilities that arose on the Yosemite update. If you don’t have Yosemite, don’t bother reading that section (just read the “installation procedure section”), but if you do, you’ll need to make additional changes.
+Note that there are certain compatibilities with this installation procedure that arose with the Yosemite update. If you don’t have Yosemite, don’t bother reading that section (just read the “installation procedure section”), but if you do, you’ll need to make additional changes. We used Homebrew to install.
+
+The Morse instructions can be found [here](https://www.openrobots.org/morse/doc/stable/user/installation/package_manager/homebrew_osx.html). 
 
 ### Installation procedure:
 1) Install Homebrew (requires Xcode and command line tools): 
@@ -96,11 +90,11 @@ If it runs smoothly, you should be ready to run the robot simulation. If there a
 
 If you are having issues with the installation, the Morse team is very helpful with answering questions. If I am available, I can also do my best to help with questions.
 
-##### Yosemite Installation:
+## Yosemite Installation:
 
 As mentioned above, there are certain incompatibilities that arise between Morse and the new Yosemite OS for Macs. Some of these may have been addressed with the newest Morse release (1.2.2), but some are not. One issue on Yosemite is that versions of Blender before 2.71 cause a “segmentation fault”. This is problematic because Morse 1.2 requires a version of Blender between 2.62 and 2.7. In order to use Blender versions past 2.7, you’ll need at least Morse 1.2.1 (which bumps the max Blender version to 2.72). See the previous section for updating to Morse 1.2.1 (if you only have 1.2).
 
-###### Problem 1
+### Problem 1
 
 If you want to use a later version of Blender, such as 2.72b (which is what we used for Yosemite), you can change the “STRICT_MAX_BLENDER_VERSION” variable in the morse initiation file. Navigate in Terminal to:
 
@@ -121,7 +115,7 @@ Change this in the VIM editor to something like “2.73”, if you’re using Bl
 
 This should allow you to use more advanced versions of Blender. 
 
-###### Problem 2
+### Problem 2
 
 Another problem we ran into was an error that read: “Fatal Python error: PyThreadState_Get: no current thread”. This is due to incompatibilities between Morse and certain Python versions. Part of the issue is that Blender must be compiled with a certain Python3 version, and Morse must be compiled with a certain Python3 version; if those versions are different, Morse raises an error. There are likely multiple ways to deal with this, but the Morse moderators in this thread (https://github.com/morse-simulator/morse/issues/576) suggested a solution that worked for us.
 
