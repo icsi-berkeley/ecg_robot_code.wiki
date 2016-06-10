@@ -153,6 +153,20 @@ You can also use _while_ instead of _if_, which stipulates that the robot carry 
 
 `> Robot1, while you are not near box1, move 1 inch north!`
 
+
+## Clarification Dialog
+
+If user input is under-specified, the Problem Solver can ask for additional information. In this case, a question is returned to the user:
+
+`> Robot1, move to the red box!`  
+`FED1_ProblemSolver: which red box?`
+
+The user can then supply more information:
+
+`> the one near the green box`
+
+The UI-Agent then incorporates the new information into the original n-tuple, and sends the modified n-tuple back to the Problem Solver.
+
 # Adding New Actions
 
 If you'd like to add new behavior to the robot, you'll need to add new vocabulary. If you want to add an entirely new procedure or behavior (e.g. "swimming"), you'd need to add code to the Problem Solver (check out [this documentation](https://github.com/icsi-berkeley/ecg_framework_code/wiki/Core-Action-Modules#problem-solver) on how the solver is written for guidelines). However, if you just want to modulate existing behavior with new actions, such as change the speed at which the robot moves, it's as easy as adding a token to the grammar.
