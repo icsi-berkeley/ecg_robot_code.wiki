@@ -91,7 +91,7 @@ _Where_ questions expect information about the location or position of an object
 `> is the blue box near the green box?`  
 `FED1_ProblemSolver: No.`  
 `> is the blue box near the big red box?`  
-`FED1_ProblemSolver: No.`  
+`FED1_ProblemSolver: Yes.`  
 
 A user can also request information about object properties, such as:
 
