@@ -39,7 +39,7 @@ This script runs the Morse "scene" with the following command:
 
 You can either run the bash script, or run the commands within it manually. If everything is installed correctly, you should see a graphics simulator with two robots and multiple colored boxes.
 
-# Initializing the Text-Based System
+# Initializing the NLU System
 
 This involves a similar procedure as in the [text-based system](https://github.com/icsi-berkeley/ecg_robot_code/wiki/Tutorial:-Text-Based-Demo#initializing-the-text-based-system), with one key difference. Instead of initializing the text-based Robot Problem Solver, it initializes the Morse Problem Solver.
 
@@ -48,7 +48,7 @@ Once the Analyzer is running, you can start the text-based system by running:
 `./setup_morse.sh`
 
 This initializes the following Agents:  
-1. **Morse Problem Solver**: receives n-tuple, solves problem, **makes API call to Morse**
+1. **Morse Problem Solver**: receives n-tuple, solves problem, **makes API call to Morse**  
 2. UI-Agent: receives text, produces n-tuple with help from Analyzer and Specializer (also sets up a proxy connection to the localhost on which the Analyzer runs)  
 3. Text-Agent: prompts user for input, sends text to UI-Agent  
 
