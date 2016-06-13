@@ -7,7 +7,7 @@ The same Robot Problem Solver that's used in the text demo can be used for the M
 
 # System Requirements
 
-This demo has the same requirements as the [ecg-framework-code](https://github.com/icsi-berkeley/ecg_framework_code/wiki/Scripts#system-requirements). Follow the guidelines there (including downloading the other ECG repositories, such as ecg_grammars), and once you've installed the dependencies, you can proceed.
+This demo has the same requirements as the [ecg-framework-code](https://github.com/icsi-berkeley/ecg_framework_code/wiki/Scripts#system-requirements). Follow the guidelines there (including downloading the other ECG repositories, such as ecg_grammars), and once you've installed the dependencies, you can proceed. Make sure you also install `ecg_framework_code`, as that provides the core components necessary to run the robot version.
 
 # Setup and Install
 
