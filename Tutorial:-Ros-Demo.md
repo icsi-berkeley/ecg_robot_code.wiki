@@ -1,5 +1,7 @@
 The ROS workspace to run ECG demos. This is basically a wrapper GIT repository to collect all required repositories as submodules for running the ECG workbench demos. All code is supposed to run under ROS indigo and tested with Ubuntu 14.04. Everything is tested with Python 2.7.X only, Python 3.X will probably not work. 
 
+You'll need to follow everything starting from this high-level repository: https://github.com/icsi-berkeley/ros_catkin_ecg_ws
+
 ## System Requirements
 
 The system requirements to run the NLU/ECG system include everything from [the framework-code](https://github.com/icsi-berkeley/ecg_framework_code/tree/73a6fcdd414dba2ea9579a0947c02c03d9a8f781), found [here](https://github.com/icsi-berkeley/ecg_framework_code/wiki/Scripts#system-requirements).
