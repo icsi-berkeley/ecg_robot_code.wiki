@@ -57,9 +57,13 @@ Source it again:
 
 	source ~/.bashrc
 
-You can test if the transport installation worked by opening two terminals, and in each of them do:
+You can test if the transport installation worked by opening two terminals, and in the first do:
 
-	python ~/ros_catkin_ecg_ws/src/ros_ecgworkbench/src/ecg/ecg_interface/ecg_framework_code/ecg-package/bin/pyre-chat-example.py
+	python ~/ros_catkin_ecg_ws/src/ros_ecgworkbench/src/ecg/ecg_interface/ecg_framework_code/src/tests/transport_test.py chat1 chat2
+
+In the second do:
+
+	python ~/ros_catkin_ecg_ws/src/ros_ecgworkbench/src/ecg/ecg_interface/ecg_framework_code/src/tests/transport_test.py chat2 chat1
 
 Now, if you enter text in one terminal, it should show up in the other terminal, too. 
 
