@@ -2,6 +2,8 @@ The ROS workspace to run ECG demos. This is basically a wrapper GIT repository t
 
 You'll need to follow everything starting from this high-level repository: https://github.com/icsi-berkeley/ros_catkin_ecg_ws
 
+**NOTE**: This tutorial is geared towards a standalone network of repositories using git _submodules_, to allow easy integration of a language understanding system for ROS researchers. If you've already done the rest of the tutorials and have `ecg_framework_code`, etc. installed, you can add a symbolic link (Symlink) to your existing installation). 
+
 ## System Requirements
 
 The system requirements to run the NLU/ECG system include everything from [the framework-code](https://github.com/icsi-berkeley/ecg_framework_code/tree/73a6fcdd414dba2ea9579a0947c02c03d9a8f781), found [here](https://github.com/icsi-berkeley/ecg_framework_code/wiki/Scripts#system-requirements).
@@ -30,6 +32,8 @@ Next, you need to initialize and update the submodules within this repository. T
 	git submodule update --init --recursive	
 	
 
+
+**NOTE**: If you've already installed the `ecg_interface` system elsewhere on your computer, you can just add a Symlink to this path.
 
 Now you need to build the workspace. Do this by 
 	
