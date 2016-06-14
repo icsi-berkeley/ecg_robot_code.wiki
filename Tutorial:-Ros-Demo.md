@@ -29,10 +29,7 @@ Next, you need to initialize and update the submodules within this repository. T
 	cd ~/ros_catkin_ecg_ws
 	git submodule update --init --recursive	
 	
-Make sure that you have checked out the py2 branch of ecg workbench:
 
-	cd ~/ros_catkin_ecg_ws/src/ros_ecgworkbench
-	git checkout py2
 
 Now you need to build the workspace. Do this by 
 	
