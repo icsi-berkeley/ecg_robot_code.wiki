@@ -6,7 +6,28 @@ You'll need to follow everything starting from this high-level repository: https
 
 ## System Requirements
 
-The system requirements to run the NLU/ECG system include everything from [the framework-code](https://github.com/icsi-berkeley/ecg_framework_code/tree/73a6fcdd414dba2ea9579a0947c02c03d9a8f781), found [here](https://github.com/icsi-berkeley/ecg_framework_code/wiki/Scripts#system-requirements).
+The system has been tested on OSX and Linux environments.
+
+The following packages are required:
+
+* [Python (versions 2.7 and up should work)](https://www.python.org/)
+* [Pyre](https://github.com/zeromq/pyre), a python port of [Zyre](https://github.com/zeromq/zyre): use `pip install https://github.com/zeromq/pyre/archive/master.zip`
+* [Jython](http://www.jython.org), python for the java platform
+* [Six](https://pypi.python.org/pypi/six), a python package for python 2/3 compatibility.
+* Java
+
+You will also need the following repository from GitHub:
+
+* [ecg-grammars](https://github.com/icsi-berkeley/ecg-grammars)
+     * **Note**: the `analyzer.sh` script assumes this is installed in the same directory as `framework_code`
+
+**Note**: Once you clone the , you'll also want to set your `PYTHONPATH` in your `bash_profile` to point to:
+
+`{INSTALL_PATH}/ecg_framework_code/src/main`
+
+You'll also need to point PYTHONPATH to:
+
+`{INSTALL_PATH}/ecg_robot_code/src/main`
 
 ## Installation and Dependencies
 The installation notes are based on the following tutorial for DARwin-OP:
