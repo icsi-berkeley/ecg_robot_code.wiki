@@ -89,17 +89,13 @@ To have the robot walking, execute the test walking script that comes with darwi
 
 	rosrun darwin_gazebo walker_demo.py
 
-Alternatively run the pickup pen scenario from the paper:
-	
-	rosrun ros_cqi run_interface.py
-
-To get started with our system, you'll want to start the CQI. Do so by entering:
+Alternatively run the pickup pen scenario from the paper. To get started with our system, you'll want to start the CQI. Do so by entering:
 
 	rosrun ros_cqi run_interface.py
 
 Take a look at all files under the folder src/ros_cqi to understand how it works. 
 
-To run the NLU system, do the following (unfortunately, you have to start the script from the scripts-folder, due to some path problems that we have not resolved so far...):
+Then start the NLU system. Do the following (unfortunately, you have to start the script from the scripts-folder, due to some path problems that we have not resolved so far...):
 
 	cd ros_catkin_ecg_ws/src/ros_ecgworkbench/scripts/
 	rosrun ros_ecgworkbench run_nlu.py 
