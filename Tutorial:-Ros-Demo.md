@@ -13,15 +13,15 @@ The following packages are required:
 * [Python (versions 2.7 and up should work)](https://www.python.org/)
 * [Pyre](https://github.com/zeromq/pyre), a python port of [Zyre](https://github.com/zeromq/zyre): use 
 
-    pip install https://github.com/zeromq/pyre/archive/master.zip
+	pip install https://github.com/zeromq/pyre/archive/master.zip
 
 * [Jython](http://www.jython.org), python for the java platform: use 
 
-    sudo apt-get install jython
+	sudo apt-get install jython
 
 * [Six](https://pypi.python.org/pypi/six), a python package for python 2/3 compatibility: use
 
-    sudo pip install six
+	sudo pip install six
 
 * Java
 
