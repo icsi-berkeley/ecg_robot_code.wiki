@@ -13,15 +13,15 @@ The following packages are required:
 * [Python (versions 2.7 and up should work)](https://www.python.org/)
 * [Pyre](https://github.com/zeromq/pyre), a python port of [Zyre](https://github.com/zeromq/zyre): use 
 
-	pip install https://github.com/zeromq/pyre/archive/master.zip
+	`pip install https://github.com/zeromq/pyre/archive/master.zip`
 
 * [Jython](http://www.jython.org), python for the java platform: use 
 
-	sudo apt-get install jython
+	`sudo apt-get install jython`
 
 * [Six](https://pypi.python.org/pypi/six), a python package for python 2/3 compatibility: use
 
-	sudo pip install six
+	`sudo pip install six`
 
 * Java
 
@@ -131,13 +131,11 @@ If you encounter an error later when running the ecg_workbench code, saying some
 
     "my" variable $jythonHome masks earlier declaration in same scope at /usr/bin/jython line 15
 
-then you should install the standalone version of jython from jython.org, and then create a script in the same directory as the jar file called just "jython":
+then you should install the standalone version of jython from jython.org, and then create a script in the same directory as the jar file called just "jython" with the following content:
 
-----------------------------------------------
-#!/bin/bash
+`#!/bin/bash`
+`java -jar /path/to/jython-standalone.version.jar "$@"`
 
-java -jar /path/to/jython-standalone.version.jar "$@"
-----------------------------------------------
 
 Then chmod +x jython and add the directory to your path (e.g. export PATH=/usr/local/jython:$PATH). To disable the ubuntu-version of jython just uninstall it
 
