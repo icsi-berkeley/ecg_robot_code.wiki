@@ -139,7 +139,9 @@ then you should install the standalone version of jython from jython.org, and th
 java -jar /path/to/jython-standalone.version.jar "$@"
 ----------------------------------------------
 
-Then chmod +x jython and add the directory to your path (e.g. export PATH=/usr/local/jython:$PATH).
+Then chmod +x jython and add the directory to your path (e.g. export PATH=/usr/local/jython:$PATH). To disable the ubuntu-version of jython just uninstall it
+
+	sudo apt-get remove jython
 
 ### 3D modeling
 
