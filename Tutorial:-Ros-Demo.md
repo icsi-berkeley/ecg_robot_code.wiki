@@ -134,6 +134,7 @@ If you encounter an error later when running the ecg_workbench code, saying some
 then you should install the standalone version of jython from jython.org, and then create a script in the same directory as the jar file called just "jython" with the following content:
 
 `#!/bin/bash`
+
 `java -jar /path/to/jython-standalone.version.jar "$@"`
 
 
