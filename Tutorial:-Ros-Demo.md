@@ -110,6 +110,7 @@ Then start the NLU system. Do the following (unfortunately, you have to start th
 	cd ros_catkin_ecg_ws/src/ros_ecgworkbench/scripts/
 	rosrun ros_ecgworkbench run_nlu.py 
 
+See troubleshooting section below if you encounter an error with jython at this point. 
 Now, enter the following in the text input console which should have come up, to move the robot to coordinates 1 1:
 
 	Robot1, move to location 1 1!
@@ -118,11 +119,29 @@ An error may show up in the window, but the robot will move. This is to be fixed
 
 
 ## Troubleshooting
+
+### Gazebo
 If there are problems with gazebo, especially the downloading of the world models, try the following before starting it:
 
 	export LC_NUMERIC=C
 
-## 3D modeling
+### Jython
+
+If you encounter an error later when running the ecg_workbench code, saying something like this:
+
+    "my" variable $jythonHome masks earlier declaration in same scope at /usr/bin/jython line 15
+
+then you should install the standalone version of jython from jython.org, and then create a script in the same directory as the jar file called just "jython":
+
+----------------------------------------------
+#!/bin/bash
+
+java -jar /path/to/jython-standalone.version.jar "$@"
+----------------------------------------------
+
+Then chmod +x jython and add the directory to your path (e.g. export PATH=/usr/local/jython:$PATH).
+
+### 3D modeling
 
 Gazebo comes with its own sdf model database. However, we'll probably want to also have our own 3d models. Therefore we need to provide an additional model database. Details on how this can be done can be found here: 
 
