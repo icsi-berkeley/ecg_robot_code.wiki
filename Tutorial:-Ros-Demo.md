@@ -6,7 +6,7 @@ You'll need to follow everything starting from this high-level repository: https
 
 ## ECG System Requirements
 
-The system has been tested on OSX and Linux environments.
+The system has been tested on Linux Ubuntu 14.04 environments so far.
 
 The following packages are required:
 
