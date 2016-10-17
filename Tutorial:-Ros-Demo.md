@@ -37,7 +37,7 @@ For ROS kinetic:
 
 	sudo apt-get install git ros-kinetic-desktop-full ros-kinetic-gazebo-plugins ros-kinetic-gazebo-ros ros-kinetic-gazebo-ros-control ros-kinetic-hector-gazebo ros-kinetic-hector-gazebo-plugins ros-kinetic-effort-controllers ros-kinetic-joint-state-controller ros-kinetic-joint-state-publisher ros-kinetic-turtlebot-teleop ros-kinetic-catkin ros-kinetic-pr2-* --fix-missing
 
-Then clone this git repository. Its root folder is a new catkin workspace, which we assume to be ~/ros_catkin_ecg_ws. You'll execute most other commands in these instructions from there. 
+Then clone [this ROS git repository](https://github.com/icsi-berkeley/ros_catkin_ecg_ws.git). Its root folder is a new catkin workspace, which we assume to be ~/ros_catkin_ecg_ws. You'll execute most other commands in these instructions from there. 
 	
 	git clone https://github.com/icsi-berkeley/ros_catkin_ecg_ws.git ~/ros_catkin_ecg_ws
 
