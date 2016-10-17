@@ -29,9 +29,15 @@ The following packages are required:
 The installation notes are based on the following tutorial for DARwin-OP:
 http://www.generationrobots.com/en/content/83-carry-out-simulations-and-make-your-darwin-op-walk-with-gazebo-and-ros
 
-Install ROS indigo, as well as the prerequisites for the gazebo_darwin packages and do:
+Install ROS, as well as the prerequisites for the gazebo_darwin packages as follow:
+
+For ROS indigo:
 
 	sudo apt-get install git ros-indigo-desktop-full ros-indigo-gazebo-plugins ros-indigo-gazebo-ros ros-indigo-gazebo-ros-control ros-indigo-hector-gazebo ros-indigo-hector-gazebo-plugins ros-indigo-effort-controllers ros-indigo-joint-state-controller ros-indigo-joint-state-publisher ros-indigo-turtlebot-teleop ros-indigo-catkin ros-indigo-pr2-*
+
+For ROS kinetic:
+
+	sudo apt-get install git ros-kinetic-desktop-full ros-kinetic-gazebo-plugins ros-kinetic-gazebo-ros ros-kinetic-gazebo-ros-control ros-kinetic-hector-gazebo ros-kinetic-hector-gazebo-plugins ros-kinetic-effort-controllers ros-kinetic-joint-state-controller ros-kinetic-joint-state-publisher ros-kinetic-turtlebot-teleop ros-kinetic-catkin ros-kinetic-pr2-*
 
 Then clone this git repository. Its root folder is a new catkin workspace, which we assume to be ~/ros_catkin_ecg_ws. You'll execute most other commands in these instructions from there. 
 	
