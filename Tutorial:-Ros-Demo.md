@@ -2,7 +2,7 @@ The ROS workspace to run ECG demos. This is basically a wrapper GIT repository t
 
 You'll need to follow everything starting from this high-level repository: https://github.com/icsi-berkeley/ros_catkin_ecg_ws
 
-**NOTE**: This tutorial is geared towards a standalone network of repositories using git _submodules_, to allow easy integration of a language understanding system for ROS researchers. If you've already done the rest of the tutorials and have `ecg_framework_code`, etc. installed, you can add a symbolic link (Symlink) to your existing installation). 
+**NOTE**: This tutorial is geared towards a standalone network of repositories using git _submodules_, to allow easy integration of our language understanding system for ROS researchers. If you've already done the rest of the tutorials and have `ecg_framework_code`, etc. installed, you can add a symbolic link (Symlink) to your existing installation instead of using the git submodule in this standalone repository. 
 
 ## ECG System Requirements
 
