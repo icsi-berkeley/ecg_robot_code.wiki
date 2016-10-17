@@ -1,7 +1,5 @@
 The ROS workspace to run ECG demos. This is basically a wrapper GIT repository to collect all required repositories as submodules for running the ECG workbench demos. All code is supposed to run under ROS indigo with Ubuntu 14.04 and ROS kinetic wth Ubuntu 16.04. Everything is tested with Python 2.7 only, Python 3.X will probably not work. 
 
-You'll need to follow everything starting from this high-level repository: https://github.com/icsi-berkeley/ros_catkin_ecg_ws
-
 **NOTE**: This tutorial is geared towards a standalone network of repositories using git _submodules_, to allow easy integration of our language understanding system for ROS researchers. If you've already done the rest of the tutorials and have `ecg_framework_code`, etc. installed, you can add a symbolic link (Symlink) to your existing installation instead of using the git submodule in this standalone repository. 
 
 ## ECG System Requirements
