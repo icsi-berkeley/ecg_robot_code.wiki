@@ -19,7 +19,7 @@ This repository contains **app** versions of the various **core** components in 
 
 Like with the `ecg_framework_code`, you'll want to manually add this to your path:
 
-`export PYTHONPATH = {PATH_TO_ROBOT_CODE}/src/main:{$PYTHONPATH}`
+`export PYTHONPATH = {PATH_TO_ROBOT_CODE}/src/main:$PYTHONPATH`
 
 # Initializing the Analyzer
 
